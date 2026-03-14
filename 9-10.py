@@ -8,6 +8,7 @@ n = int(lines[1].strip())
 
 result = []
 
+
 def date_to_days(day, month):
     days_in_month = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31]
     return sum(days_in_month[:month-1]) + day
